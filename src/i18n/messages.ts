@@ -85,19 +85,19 @@ export const messages = {
       experienceTitle: 'Опыт',
       experience: [
         {
-          period: 'КОНЕЦ 2020 · ОКОЛО ПОЛУГОДА',
+          period: '2020–2021',
           title: 'Лига А · командная разработка',
           description: 'Работал над несколькими проектами. Более трёх месяцев занимался интернет-магазином ламината для Кастамону.',
         },
         {
-          period: 'ПО НАСТОЯЩЕЕ ВРЕМЯ',
+          period: '2021–ПО НАСТОЯЩЕЕ ВРЕМЯ',
           title: 'СтройРемонт · системное администрирование и разработка',
           description: 'Администрирую сеть и 1С: Управление торговлей, УНФ и Бухгалтерию предприятия. Пишу обработки, включая XML-выгрузку товаров для интернет-магазина и товарных фидов. Практикую Яндекс Директ и SEO на действующем магазине.',
         },
       ],
       educationTitle: 'Обучение',
       education: [
-        { period: '2018', title: 'Фронтенд-разработчик #3', description: 'HTML Academy · большой курс с упором на доступность и базу фронтенд-разработки.' },
+        { period: '2018', title: 'Фронтенд-разработчик #3', description: 'HTML Academy · расширенный курс с упором на доступность и базу фронтенд-разработки.' },
         { period: '2019', title: 'JavaScript, уровень 1', description: 'HTML Academy.' },
         { period: '2020', title: 'React. Разработка сложных клиентских приложений', description: 'HTML Academy.' },
       ],
@@ -188,17 +188,17 @@ export const messages = {
       experienceTitle: 'Experience',
       experience: [
         {
-          period: 'LATE 2020 · ABOUT SIX MONTHS', title: 'Liga A · team development',
+          period: '2020–2021', title: 'Liga A · team development',
           description: 'I worked across several projects, including more than three months on a laminate online store for Kastamonu.',
         },
         {
-          period: 'ONGOING', title: 'StroyRemont · systems administration and development',
+          period: '2021–PRESENT', title: 'StroyRemont · systems administration and development',
           description: 'I administer the network and 1C systems: Trade Management, Small Business Management and Accounting. I write custom tools, including XML product exports for the online store and product feeds. I also work with Yandex Direct and SEO for the live store.',
         },
       ],
       educationTitle: 'Education',
       education: [
-        { period: '2018', title: 'Frontend Developer #3', description: 'HTML Academy · an extensive course focused on accessibility and frontend fundamentals.' },
+        { period: '2018', title: 'Frontend Developer #3', description: 'HTML Academy · a comprehensive course focused on accessibility and frontend fundamentals.' },
         { period: '2019', title: 'JavaScript, Level 1', description: 'HTML Academy.' },
         { period: '2020', title: 'React. Developing Complex Client Applications', description: 'HTML Academy.' },
       ],
